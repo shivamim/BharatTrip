@@ -1,23 +1,13 @@
 # BharatTrip Refund Desk
 
-Open index.html in a modern browser. No install, API keys or backend. Keep the files together.
+Open index.html in a browser. No build, backend or API keys required.
 
-## Free GitHub Pages hosting
+For GitHub Pages select Settings → Pages → Deploy from a branch → main → / (root) → Save.
 
-1. Create a public GitHub repository. Extract the ZIP first. Upload the contents so index.html is at the root of main.
-2. In Settings → Pages, select Deploy from a branch, main, / (root), and Save. For this route, omit the optional .github folder when uploading.
-3. Once published, open the URL in Settings → Pages. Share that URL with reviewers.
+Start with RF-9000. Compare the trackers, mark a review, filter or export the queue. Try AI triage with a sample message. Use / for search and arrow keys to navigate cases.
 
-If pushing the full folder with Git, select GitHub Actions as the Pages source instead. Push main including .github/workflows/pages.yml. Run Publish Refund Desk manually from Actions if the first push preceded setup.
+All demo records are generated locally in data.js. Charts reflect illustrative dates. The separate case study gives aggregate findings from the original synthetic exercise. No source workbook or private report is included.
 
-## Demo
+Message routing uses local TF-IDF nearest-neighbour matching against example phrases. Scores below 0.22 trigger manual review. Verify every suggestion. Review marks stay in localStorage. No messages or payments are sent.
 
-Start with RF-1508. Compare Support and Finance, read the open complaint, then mark reviewed. Use / to search within a filter and the arrow keys to navigate. Select All refunds to search the entire dataset. Export downloads the filtered records. Chart bars show February through June by request date, falling back to Finance receipt date. Categories overlap.
-
-Try AI triage with the examples. The browser compares unique words using inverse document frequency and cosine similarity. Labels come from manually categorized synthetic complaint templates and six extra examples. Below 0.22 the tool defers to manual review. Example matches do not measure generalization. Confirm booking details independently.
-
-## Scope
-
-The included PDF and data.js become public when deployed. Only use synthetic data. The 749 tracker IDs exclude off-tracker complaints. Repeat entries show first-row values and require manual reconciliation. Review marks use localStorage on the current origin. No messages are transmitted and no payments are initiated.
-
-DM Sans is bundled under the SIL Open Font License. See FONT-LICENSE.txt.
+DM Sans is bundled under the SIL Open Font License.

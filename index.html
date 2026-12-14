@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BharatTrip · Refund desk</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap flex"><b class="brand"><svg width="34" height="34" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="#ed5529"/><path d="M5 19 30 6 19 31l-3-10 8-9-10 7Z" fill="white"/></svg>BharatTrip</b><span class="sep">/</span><span class="ops">Operations</span><div class="grow"></div><a href="case.html" target="_blank">Case study</a><button class="primary" onclick="modal.showModal()">✦ &nbsp; AI triage</button></div></header>
+<main class="wrap">
+<div class="hero">
+<svg viewBox="0 0 810 216" class="scene" aria-hidden="true">
+<defs>
+<linearGradient id="haze"><stop stop-color="#f8f7f2"/><stop offset=".45" stop-color="#f8f7f2" stop-opacity="0"/></linearGradient>
+<pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#fff" opacity=".35"/></pattern>
+</defs>
+<circle cx="610" cy="113" r="84" fill="#ff8952"/>
+<g fill="#f8f7f2" class="cloud"><path d="M430 83h161q-4-8-25-8-16-17-36-8-12-35-52-17-10 5-15 19-28 2-33 14M655 112h143q-14-9-38-9-17-25-39-8-23-4-32 10Z"/></g>
+<path fill="#d4dcd3" d="M0 187 144 107 194 128 310 68 405 121 459 106 557 150 674 105 710 126 817 71V216H0Z"/>
+<path fill="#97b4a9" d="M0 177 226 133 301 161 420 83 505 132 551 121 609 156 734 82 820 139V216H0Z"/>
+<path fill="#f5f3e8" d="m420 83-54 36 35-14 6 7 12-13 23 17-2-11 31 7Zm314-1-58 35 41-13 5 10 13-15 38 9Z"/>
+<path fill="#507e76" d="M50 216 237 156 335 183 425 137 565 179 641 146 695 153 810 112V216Z"/>
+<path fill="#224f49" d="M204 216Q400 138 513 190T810 143V216Z"/>
+<path fill="url(#grain)" d="M0 185 420 100 600 154 810 105V216H0Z"/>
+<rect width="810" height="216" fill="url(#haze)"/>
+<path class="trail" d="M55 145C299 194 327 10 503 44" stroke="#314a43" stroke-dasharray="5 6" stroke-width="1.6" fill="none"/>
+<g class="jet"><path transform="translate(495 42) rotate(9)" d="M0 0 11 0 1-18 7-18 28 0H43Q59 4 43 7H28L7 25H1L11 7H0L-9 13H-13L-9 3-13-7H-9Z" fill="#183e38"/></g>
+</svg>
+<div class="title"><div class="mono"><i></i> DEMO DATA &nbsp; / &nbsp; 30 JUN 2026</div><h1>Refund desk<span>.</span></h1><p>Track handoffs, investigate gaps and follow up with agents.</p></div></div>
+<div class="cards" id="cards"></div>
+<div class="grid">
+<article><section><h2>Review queue</h2><small id="count"></small><div class="grow"></div><button id="export" title="Download filtered cases">Export ↓</button></section>
+<nav><input id="q" type="search" placeholder="Search ID, agent or route" aria-label="Search within filter"><select id="filter" aria-label="Queue filter"></select></nav>
+<div class="item labels"><span>Ticket</span><span>Agent / Route</span><span>Review</span></div>
+<div id="list"></div></article>
+<article id="detail"></article></div>
+<footer>Demo workspace · Synthetic data · Review marks stay in this browser. For repeat entries, verify amounts against the original records. No messages or payments are sent.</footer>
+</main>
+<dialog id=modal><section><h2>Message triage</h2><button onclick="modal.close()">Close</button></section>Paste an agent message or try an example.
+<nav id=examples></nav><textarea id=msg rows=4 placeholder="Paste a refund query…" aria-label="Message"></textarea><button class=primary onclick="predict()">Suggest next step</button><aside id=result hidden></aside><small>Local AI · TF-IDF nearest-neighbour classifier trained on labelled complaint phrases. Similarity is not confidence. A person must verify every suggestion.</small></dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>
